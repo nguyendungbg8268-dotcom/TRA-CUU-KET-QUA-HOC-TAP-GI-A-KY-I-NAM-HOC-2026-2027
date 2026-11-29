@@ -374,15 +374,15 @@ function traCuu() {
     let hs = data[sbd];
     kq.innerHTML = `Họ và tên: ${hs.ten} <br>
                     Ngày sinh: ${hs.ns} <br>
-		    Lớp: ${hs.lop} <br><br>
-                    Toán: ${hs.toan} <br>
-                    Văn: ${hs.van} <br>
-                    Anh: ${hs.anh} <br>
-		    GDCD: ${hs.gdcd} <br>
-		    CNghệ: ${hs.cn} <br>
-		    Tin: ${hs.tin} <br>
-		    KHTN: ${hs.khtn} <br>
-		    LS&ĐL: ${hs.lsdl} <br>`;
+		    Lớp: ${hs.Lop} <br><br>
+                    Toán: ${hs.Toan} <br>
+                    Văn: ${hs.Van} <br>
+                    Anh: ${hs.Anh} <br>
+		    GDCD: ${hs.GDCD} <br>
+		    CNghệ: ${hs.CN} <br>
+		    Tin: ${hs.Tin} <br>
+		    KHTN: ${hs.KHTN} <br>
+		    LS&ĐL: ${hs.LSDL} <br>`;
   } else {
     kq.innerHTML = "Không tìm thấy!";
   }
